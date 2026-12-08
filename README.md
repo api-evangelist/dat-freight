@@ -66,7 +66,7 @@
 
 DAT Freight & Analytics operates the largest truckload freight marketplace in North America - the DAT One load board - along with RateView, the industry's benchmark for spot and contract freight rates drawn from hundreds of billions of dollars in real transactions. DAT exposes these products to Transportation Management Systems (TMS) and freight platforms through the DAT Developer Portal (developer.dat.com), a RESTful API suite covering load posting and search, RateView rate lookups, BookNow instant booking, and shipment tracking. Access is subscription-gated: RESTful integration requires a DAT One load board subscription and a service (organization) account, and RateView access requires a Combo Pro or Combo Premium plan. Every request is authenticated with a two-tier token model - an organization token issued from service-account credentials plus a user token for the account making the call.
 
-**Areas:** Freight · Trucking · Load Board · Logistics · Freight Rates · RateView · Supply Chain · Transportation · Analytics
+**Areas:** Freight · Trucking · Load Board · Logistics · Freight Rates · Rate View · Supply Chain · Transportation · Analytics
 
 ## DAT Freight & Analytics on APIs.io
 
@@ -89,7 +89,31 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Dat Freight Agentic Access](https://apis.io/agentic-access/dat-freight/dat-freight-agentic-access/)
+- [DAT Freight & Analytics Agentic Access](https://apis.io/agentic-access/dat-freight/dat-freight-agentic-access/)
+
+#### JSON Schema (13)
+
+The data models the API reads and writes.
+
+- [Asset](https://apis.io/schemas/dat-freight/dat-freight-asset/)
+- [AssetInput](https://apis.io/schemas/dat-freight/dat-freight-asset-input/)
+- [Booking](https://apis.io/schemas/dat-freight/dat-freight-booking/)
+- [BookingRequest](https://apis.io/schemas/dat-freight/dat-freight-booking-request/)
+- [LoadSearchRequest](https://apis.io/schemas/dat-freight/dat-freight-load-search-request/)
+- [LoadSearchResults](https://apis.io/schemas/dat-freight/dat-freight-load-search-results/)
+- [OrganizationTokenRequest](https://apis.io/schemas/dat-freight/dat-freight-organization-token-request/)
+- [RateLookupRequest](https://apis.io/schemas/dat-freight/dat-freight-rate-lookup-request/)
+- [RateLookupResults](https://apis.io/schemas/dat-freight/dat-freight-rate-lookup-results/)
+- [Shipment](https://apis.io/schemas/dat-freight/dat-freight-shipment/)
+- [ShipmentInput](https://apis.io/schemas/dat-freight/dat-freight-shipment-input/)
+- [TokenResponse](https://apis.io/schemas/dat-freight/dat-freight-token-response/)
+- [UserTokenRequest](https://apis.io/schemas/dat-freight/dat-freight-user-token-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Dat Freight Context](https://apis.io/jsonld/dat-freight/dat-freight-context/)
 
 #### Collections (7)
 
@@ -103,30 +127,36 @@ Postman and Open Collection request collections.
 - [DAT Freight & Analytics API (Modeled) BookNow RateView API](https://apis.io/collections/dat-freight/open-dat-freight-rateview-api/)
 - [DAT Freight & Analytics API (Modeled) BookNow Tracking API](https://apis.io/collections/dat-freight/open-dat-freight-tracking-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [DAT Freight & Analytics API Rules](https://apis.io/rules/dat-freight/dat-freight-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Dat Freight Authentication](https://apis.io/security/dat-freight/dat-freight-authentication/)
-- [Dat Freight Domain Security](https://apis.io/security/dat-freight/dat-freight-domain-security/)
+- [DAT Freight & Analytics Authentication](https://apis.io/security/dat-freight/dat-freight-authentication/)
+- [DAT Freight & Analytics Domain Security](https://apis.io/security/dat-freight/dat-freight-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Dat Freight Plans Pricing](https://apis.io/plans/dat-freight/dat-freight-plans-pricing/)
+- [DAT Freight & Analytics Plans Pricing](https://apis.io/plans/dat-freight/dat-freight-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Dat Freight Rate Limits](https://apis.io/rate-limits/dat-freight/dat-freight-rate-limits/)
+- [DAT Freight & Analytics Rate Limits](https://apis.io/rate-limits/dat-freight/dat-freight-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Dat Freight Finops](https://apis.io/finops/dat-freight/dat-freight-finops/)
+- [DAT Freight & Analytics Finops](https://apis.io/finops/dat-freight/dat-freight-finops/)
 
 ## Where to find this API
 
@@ -134,23 +164,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.dat.com)
 - [Documentation](https://developer.dat.com/)
+- [Pricing](https://www.dat.com/pricing)
 - [Sign up](https://www.dat.com/api-integration)
 - [Blog](https://www.dat.com/blog)
+- [Terms of service](https://www.dat.com/terms-and-conditions)
+- [Privacy policy](https://outgo.dat.com/legal/privacy)
+- [Status](https://status.dat.com)
 
 ## API Evangelist rating
 
-**Kin Score 28.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 50.5 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 55.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 25.0 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 23.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -160,7 +194,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -173,8 +207,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/dat-freight/](https://apis.io/providers/dat-freight/).
 
