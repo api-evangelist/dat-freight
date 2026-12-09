@@ -166,6 +166,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://developer.dat.com/)
 - [Pricing](https://www.dat.com/pricing)
 - [Sign up](https://www.dat.com/api-integration)
+- [Support](https://support.dat.com/)
 - [Blog](https://www.dat.com/blog)
 - [Terms of service](https://www.dat.com/terms-and-conditions)
 - [Privacy policy](https://outgo.dat.com/legal/privacy)
